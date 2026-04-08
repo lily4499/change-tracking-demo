@@ -6,8 +6,8 @@ const PORT = 3000;
 app.get("/", (req, res) => {
   res.send(`
     <h1>Change Tracking Demo</h1>
-    <p>This app is used to show Git workflow, pull requests, and release tracking.</p>
-    <p>Version: 1.0.0</p>
+    <p>This app now shows a change made through a feature branch.</p>
+    <p>Version: 1.1.0</p>
   `);
 });
 
