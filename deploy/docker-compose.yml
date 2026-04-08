@@ -1,0 +1,8 @@
+version: "3.8"
+
+services:
+  web:
+    build: ../app
+    container_name: change-tracking-demo
+    ports:
+      - "3000:3000"
